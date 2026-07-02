@@ -1,0 +1,6 @@
+# local Claude Code permission grants — machine-specific, may contain local paths
+.claude/settings.local.json
+
+node_modules/
+.DS_Store
+*.log

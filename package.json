@@ -1,0 +1,16 @@
+{
+  "name": "claude-control",
+  "version": "1.0.0",
+  "description": "Oh wow, Claude dashboard № 739,549 finally landed. Fleet command station for every Claude agent on this machine — tokens, sub-agents, routines, and stop/pause/dive controls.",
+  "type": "module",
+  "bin": {
+    "claude-control": "server.js"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Claude Control</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <header class="master" id="master">
+    <div class="master__row master__row--top">
+      <div class="plate">
+        <span class="plate__logo" aria-hidden="true"></span>
+        <div class="plate__text">
+          <h1>Claude&nbsp;Control</h1>
+          <span class="plate__sub">Fleet Command Station</span>
+        </div>
+      </div>
+
+      <div class="limits" id="limits" title="Subscription usage limits — same data as /usage in the CLI">
+        <div class="limits__empty" id="limitsEmpty">usage limits — connecting…</div>
+      </div>
+
+      <div class="counters" id="counters">
+        <div class="counter"><b data-c="agents">–</b><i>agents</i></div>
+        <div class="counter"><b data-c="subs">–</b><i data-cl="subs">sub-agents</i></div>
+        <div class="counter"><b data-c="procs">–</b><i>pids</i></div>
+        <div class="counter counter--amber"><b data-c="cost">–</b><i data-cl="cost">est spend</i></div>
+      </div>
+    </div>
+
+    <div class="master__row master__row--nav">
+      <nav class="modes" id="modes">
+        <a href="#/console" data-mode="console" class="mode">Console</a>
+        <a href="#/log" data-mode="log" class="mode">Log</a>
+        <a href="#/history" data-mode="history" class="mode">History</a>
+        <a href="#/cloud" data-mode="cloud" class="mode">Cloud</a>
+      </nav>
+      <div class="pollstat">
+        <span class="lamp" id="pollLamp"></span>
+        <span id="pollTxt">connecting…</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="view" class="view"></main>
+
+  <footer class="baseplate" id="baseplate">reading ~/.claude · nothing leaves this machine</footer>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
